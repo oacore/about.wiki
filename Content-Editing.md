@@ -1,5 +1,3 @@
-# Content Editing
-
 We provide almost all your data in the `/data` directory. There are general sections of the website in YAML files and some sections in Markdown files.
 
 Our YAML files support rich-text format where it's necessary. You can use any markdown formatting tools, i.e. paragraphs, links, lists, images and even heading when it's necessary.
